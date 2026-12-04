@@ -12,6 +12,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Rejestruj konto"
+        android:background="#008080"
+        android:textColor="@color/white"
+        android:textSize="30sp"
         />
     <TextView
         android:layout_width="match_parent"
@@ -45,6 +48,7 @@
         android:inputType="textPassword"
         />
     <Button
+        android:id="@+id/btnZatwierdz"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="ZATWIERDŹ"
